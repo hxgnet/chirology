@@ -120,5 +120,25 @@
     "不同流派不一致时并列呈现，不强行统一。",
     "不输出寿命、死亡、疾病、婚姻次数、财富、职业成功等确定性预言。",
     "没有对应资料时明确标注资料不足，不用通用吉凶文案填充。"
+  ],
+  "knowledge_files": [
+    {
+      "id": "combinations",
+      "file": "combinations.json",
+      "title": "跨类别组合阅读",
+      "description": "八组主线、掌丘与掌部形态的历史并读方式。"
+    },
+    {
+      "id": "hand-types",
+      "file": "hand-types.json",
+      "title": "传统手型分类",
+      "description": "旧西方手相中的方形、锥形、匙形与混合型等分类。"
+    },
+    {
+      "id": "symbols",
+      "file": "symbols.json",
+      "title": "掌纹符号词典",
+      "description": "岛形、十字、星形、方格、三角、分叉和平行线等旧式术语。"
+    }
   ]
 }
