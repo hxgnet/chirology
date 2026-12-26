@@ -35,24 +35,48 @@ body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:
 <div class="hero-grid"><div class="palm-card">
 <div class="hand-actions"><button type="button" id="rightHand" aria-pressed="true">右手预览</button><button type="button" id="leftHand" aria-pressed="false">左手预览</button><button type="button" id="themeToggle">明暗切换</button></div>
 <div class="atlas"><div class="hand-stage">
-<svg class="hand-svg" id="anatomyHand" viewBox="0 0 520 650" role="img" aria-label="带有主要掌纹与皮肤褶皱细节的手掌图">
-<defs><linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d5b8"/><stop offset=".48" stop-color="#e9b995"/><stop offset="1" stop-color="#d99e7b"/></linearGradient><radialGradient id="palmLight"><stop offset="0" stop-color="#f5d2b4" stop-opacity=".85"/><stop offset="1" stop-color="#c98c68" stop-opacity="0"/></radialGradient><filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter></defs>
-<ellipse cx="260" cy="620" rx="112" ry="16" fill="#98775e" opacity=".16" filter="url(#softShadow)"/>
-<!-- realistic hand silhouette: five fingers, palm, thumb and wrist -->
-<path class="hand-shape" d="M151 590 Q137 571 130 542 L112 478 Q104 451 87 426 Q67 397 49 365 Q34 338 49 322 Q65 306 82 323 L132 378 L121 194 Q119 165 141 159 Q164 153 173 181 L193 337 L190 91 Q190 53 216 48 Q245 43 251 80 L263 326 L275 112 Q278 75 305 74 Q333 74 335 111 L332 337 L356 165 Q361 132 388 137 Q416 143 409 178 L381 378 L407 335 Q423 310 445 324 Q467 339 452 367 L409 456 Q393 487 390 521 Q388 566 361 592 Q323 625 255 625 Q188 625 151 590Z"/>
-<path class="hand-shadow" d="M155 578 Q176 604 224 607 Q311 615 363 579 M143 381 Q163 411 173 447 M382 379 Q360 414 349 449 M173 181 Q182 211 183 248 M251 81 Q259 147 263 218 M335 112 Q340 184 332 253"/>
-<ellipse cx="254" cy="425" rx="126" ry="150" fill="url(#palmLight)"/>
-<!-- finger joints and natural creases -->
-<g class="crease fine"><path d="M123 184 Q148 174 169 186 M194 109 Q218 101 246 111 M279 133 Q304 123 330 134 M361 187 Q383 179 405 190"/><path d="M128 215 Q151 208 173 218 M195 144 Q219 138 247 148 M279 167 Q305 159 332 170 M356 218 Q381 210 401 221"/><path d="M144 266 Q160 259 178 267 M198 211 Q221 205 249 215 M278 230 Q304 223 330 232 M350 280 Q372 272 391 281"/><path d="M100 351 Q113 344 128 355 M398 350 Q416 342 431 354"/></g>
-<g class="crease"><path d="M154 382 Q190 366 225 377 M291 378 Q333 361 369 382"/><path d="M145 425 Q169 444 189 473 M365 423 Q343 450 330 482"/><path d="M197 512 Q251 533 310 511 M177 548 Q250 568 329 546"/><path d="M129 474 Q149 487 166 510 M380 477 Q360 493 347 515"/></g>
-<!-- principal palm lines are clickable -->
-<path class="palm-line" data-line="heart" tabindex="0" role="button" aria-label="感情线" d="M390 350 C337 329 282 329 235 341 C198 351 166 350 143 341"/>
-<path class="palm-line" data-line="head" tabindex="0" role="button" aria-label="智慧线" d="M145 379 C194 382 238 398 280 420 C319 440 351 460 382 478"/>
-<path class="palm-line" data-line="life" tabindex="0" role="button" aria-label="生命线" d="M148 361 C174 379 205 411 211 452 C220 501 211 548 198 579"/>
-<path class="palm-line" data-line="fate" tabindex="0" role="button" aria-label="命运线" d="M263 568 C258 510 262 455 264 411 C266 385 265 365 265 344"/>
-<path class="palm-line fine" data-line="sun" tabindex="0" role="button" aria-label="太阳线" d="M337 550 C345 505 347 462 350 430 C352 411 356 397 360 384"/>
-<path class="palm-line fine" data-line="marriage" tabindex="0" role="button" aria-label="婚姻线" d="M407 292 C422 286 438 287 452 294"/>
-<g class="crease fine"><path d="M109 394 Q122 412 133 421 M116 412 Q128 429 139 438 M393 398 Q409 408 423 407 M388 416 Q403 428 418 428"/><path d="M214 588 Q252 598 293 588 M232 601 Q258 608 285 600"/><path d="M156 405 Q172 414 182 431 M151 418 Q168 430 178 445 M166 461 Q180 475 184 493 M177 483 Q190 500 192 518 M197 535 Q215 546 231 550"/><path d="M303 395 Q322 385 342 391 M298 409 Q321 398 345 404 M287 435 Q309 426 328 432 M275 454 Q298 446 317 452 M251 482 Q274 475 293 482"/><path d="M204 365 Q228 357 249 363 M278 359 Q300 352 321 359 M224 389 Q244 383 263 389 M244 410 Q263 405 281 411"/></g>
+<svg class="hand-svg" id="anatomyHand" viewBox="0 0 520 650" role="img" aria-label="重新绘制的手掌解剖示意图，含掌心主褶纹与细小皮肤褶皱">
+<defs>
+ <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8ddc6"/><stop offset=".42" stop-color="#edc09f"/><stop offset=".78" stop-color="#dfa982"/><stop offset="1" stop-color="#c98c68"/></linearGradient>
+ <radialGradient id="palmLight"><stop offset="0" stop-color="#fff0df" stop-opacity=".76"/><stop offset="1" stop-color="#c98c68" stop-opacity="0"/></radialGradient>
+ <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+ <path id="palmSilhouette" d="M158 603 Q145 589 140 564 L119 487 Q111 461 92 438 L48 387 Q31 367 45 348 Q60 330 80 347 L139 399 L129 207 Q127 174 151 167 Q176 160 186 191 L207 363 L205 91 Q205 51 234 45 Q265 39 272 80 L281 357 L294 111 Q297 73 326 72 Q356 72 358 111 L354 366 L378 166 Q382 133 410 140 Q437 147 429 182 L399 406 L425 375 Q442 355 461 371 Q479 387 464 410 L413 489 Q399 512 397 544 Q395 583 365 605 Q326 631 260 632 Q193 632 158 603Z"/>
+ <clipPath id="handClip"><use href="#palmSilhouette"/></clipPath>
+</defs>
+<ellipse cx="260" cy="625" rx="126" ry="13" fill="#80634d" opacity=".16" filter="url(#softShadow)"/>
+<use href="#palmSilhouette" class="hand-shape"/>
+<g clip-path="url(#handClip)">
+ <ellipse cx="264" cy="432" rx="137" ry="178" fill="url(#palmLight)"/>
+ <path class="hand-shadow" d="M161 582 Q202 614 260 614 Q330 614 378 579 M145 401 Q166 424 178 461 M394 403 Q375 435 362 467 M185 193 Q194 246 196 302 M272 82 Q279 171 281 260 M358 113 Q363 195 354 287"/>
+ <!-- natural finger flexion creases -->
+ <g class="crease fine">
+  <path d="M137 203 Q158 190 181 202 M137 229 Q161 217 184 231 M211 112 Q239 101 266 114 M210 145 Q239 134 268 147 M300 132 Q326 120 352 134 M299 166 Q327 154 354 168 M386 190 Q408 181 428 196 M383 222 Q406 213 424 229"/>
+  <path d="M149 270 Q169 261 188 272 M211 211 Q239 203 269 215 M297 231 Q326 221 354 234 M375 279 Q397 271 416 286"/>
+  <path d="M104 365 Q119 354 132 366 M415 373 Q435 360 452 374"/>
+ </g>
+ <!-- anatomical palmar flexion creases -->
+ <g class="crease">
+  <path d="M153 393 Q194 375 235 389 Q275 404 312 390 Q350 375 385 393"/>
+  <path d="M148 432 Q171 449 191 481 Q204 505 210 535"/>
+  <path d="M385 430 Q365 453 352 484 Q341 509 338 535"/>
+  <path d="M188 548 Q255 567 330 548 M174 573 Q255 594 346 572"/>
+  <path d="M111 466 Q132 481 151 509 M405 467 Q385 485 371 510"/>
+ </g>
+ <!-- major lines: every stroke is clipped to the hand silhouette -->
+ <path class="palm-line" data-line="heart" tabindex="0" role="button" aria-label="感情线" d="M388 365 C344 342 302 343 265 352 C222 362 184 360 151 348"/>
+ <path class="palm-line" data-line="head" tabindex="0" role="button" aria-label="智慧线" d="M151 397 C196 397 236 410 274 431 C313 452 348 470 386 480"/>
+ <path class="palm-line" data-line="life" tabindex="0" role="button" aria-label="生命线" d="M151 376 C184 393 214 425 226 463 C239 505 231 548 211 580"/>
+ <path class="palm-line" data-line="fate" tabindex="0" role="button" aria-label="命运线" d="M263 580 C258 528 260 483 263 444 C266 411 267 382 266 354"/>
+ <path class="palm-line fine" data-line="sun" tabindex="0" role="button" aria-label="太阳线" d="M335 562 C342 515 345 478 349 447 C351 426 354 407 360 390"/>
+ <path class="palm-line fine" data-line="marriage" tabindex="0" role="button" aria-label="婚姻线" d="M389 335 Q405 328 420 336"/>
+ <!-- small natural skin folds in palm -->
+ <g class="crease fine">
+  <path d="M158 414 Q174 425 184 442 M151 430 Q168 442 178 458 M169 469 Q184 486 188 505 M181 495 Q197 512 199 530"/>
+  <path d="M300 403 Q322 392 344 400 M294 421 Q320 410 346 418 M286 447 Q310 437 333 445 M279 467 Q302 457 324 465 M250 493 Q273 486 296 494"/>
+  <path d="M199 375 Q222 367 245 375 M278 370 Q301 362 324 369 M220 402 Q243 395 264 402 M247 425 Q267 419 286 426"/>
+  <path d="M212 589 Q258 602 305 589 M232 606 Q261 612 289 605"/>
+ </g>
+</g>
 </svg></div>
 <div><div class="readout" id="palmInfo" aria-live="polite"><h3>掌纹图解</h3><p>点击手掌上的深色主线，查看位置与传统名称。切换左右手可预览镜像方向。</p></div>
 <div class="line-list"><button data-line="heart">感情线</button><button data-line="head">智慧线</button><button data-line="life">生命线</button><button data-line="fate">命运线</button><button data-line="sun">太阳线</button><button data-line="marriage">婚姻线</button></div><p class="hint">这是细节化的矢量教学插图，仍是示意图，不是你的真实手纹照片。传统掌纹说法仅供文化阅读。</p></div></div></div>
