@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>掌纹志｜手相掌纹百科</title>
 <style>
-:root{--bg:#f4efe7;--paper:#fffdf8;--ink:#30291f;--muted:#766b5e;--line:#dfd3c4;--accent:#986747;--soft:#efe2d3;--shadow:0 14px 38px #46321b12}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}header{padding:38px max(18px,calc((100% - 1100px)/2)) 28px;background:radial-gradient(circle at 85% 0,#e7c8a8,transparent 36%),linear-gradient(135deg,#f7efe5,#eee1d2);border-bottom:1px solid var(--line)}header h1{font-size:clamp(30px,5vw,50px);letter-spacing:.06em;margin:0}header>p{color:var(--muted)}header>p:nth-of-type(2){background:#fff9;padding:13px 16px;border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:14px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}nav a{color:var(--ink);background:#ffffffaa;border:1px solid #d8c6b4;border-radius:999px;padding:6px 12px;text-decoration:none;font-size:14px}nav a:hover{background:var(--accent);color:white}body>hr{display:none}section{max-width:1100px;margin:22px auto;padding:26px clamp(16px,4vw,36px);background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}h2{font-size:25px;margin:0 0 16px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--soft)}fieldset{border:1px solid var(--line);border-radius:14px;margin:14px 0;padding:13px}label{display:inline-flex;gap:6px;margin:5px 12px 5px 0}button{cursor:pointer;border:1px solid var(--line);border-radius:999px;background:var(--soft);padding:8px 14px;color:var(--ink)}footer{max-width:1100px;margin:20px auto;padding:24px;color:var(--muted);font-size:13px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:20px;align-items:center}.palm-card{background:linear-gradient(145deg,#f7eee4,#ead8c5);border:1px solid #ddc8b2;border-radius:20px;padding:12px}.palm-svg{width:100%;height:auto;display:block;max-height:580px}.palm-fill{fill:#e6bfa0;stroke:#a87554;stroke-width:3;stroke-linejoin:round}.palm-shade{fill:none;stroke:#c48f6d;stroke-width:1.5;opacity:.6}.palm-line{fill:none;stroke:#8b513a;stroke-width:4;stroke-linecap:round}.palm-line.minor{stroke:#b77b5b;stroke-width:2}.hotspot{cursor:pointer;outline:none}.hotspot circle{fill:#fff9ef;stroke:#8b513a;stroke-width:2.5}.hotspot text{font-size:13px;font-weight:700;fill:#573b2c;text-anchor:middle;dominant-baseline:middle}.hotspot:hover circle,.hotspot:focus circle{fill:#8b513a}.hotspot:hover text,.hotspot:focus text{fill:white}.diagram-side{display:grid;gap:12px}.info-panel{padding:18px;border-radius:16px;background:#f8f2ea;border:1px solid var(--line);min-height:160px}.info-panel h3{margin:4px 0 8px;color:var(--accent)}.info-panel p,.subnote{color:var(--muted);font-size:13px}.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px}.legend button{text-align:left;border-radius:12px;background:#fffaf3}.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700}.diagram-tabs,.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.diagram-tabs button[aria-pressed=true]{background:var(--accent);color:white}.mount-map{display:none}.mount-label{font-size:12px;fill:#5d4030;font-weight:700;text-anchor:middle}
-@media(max-width:760px){header{padding:28px 16px 20px}.hero-grid{grid-template-columns:1fr}section{margin:13px 9px;padding:19px 14px;border-radius:16px;overflow:hidden}table{display:block;overflow-x:auto}th,td{min-width:115px}.legend{grid-template-columns:1fr 1fr}}
-body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:#494036;--soft:#342b23;--accent:#d4a17c;color-scheme:dark}body.auto-dark header{background:linear-gradient(135deg,#29221c,#211b17)}body.auto-dark .palm-card{background:linear-gradient(145deg,#382a21,#29211c)}body.auto-dark .palm-fill{fill:#9b6c50;stroke:#d0a17f}body.auto-dark .info-panel{background:#2b241e}body.auto-dark .legend button{background:#2b241e;color:var(--ink)}
+:root{--bg:#f4f0e9;--card:#fffdf9;--ink:#30291f;--muted:#776c60;--line:#e1d7ca;--accent:#946445;--soft:#f1e6da;--skin:#e8b995;--skin2:#d69b76}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}header{padding:28px max(16px,calc((100% - 1040px)/2)) 20px;background:linear-gradient(125deg,#f8f1e8,#ead8c5);border-bottom:1px solid var(--line)}header h1{font-size:clamp(27px,4vw,42px);margin:0;letter-spacing:.04em}header>p{margin:5px 0;color:var(--muted)}header>p:nth-of-type(2){font-size:12px;max-width:950px;padding:8px 12px;background:#fff9;border-radius:10px}nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}nav a{font-size:12px;text-decoration:none;color:var(--ink);border:1px solid #d6c5b4;background:#fff9;border-radius:99px;padding:4px 10px}body>hr{display:none}section,.fold{max-width:1040px;margin:16px auto;padding:20px clamp(14px,3vw,28px);background:var(--card);border:1px solid var(--line);border-radius:17px}h2{font-size:21px;margin:0 0 13px}h3{font-size:16px;margin:18px 0 6px}p{margin:8px 0}table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--soft)}.fold{padding:0;overflow:hidden}.fold summary{padding:14px 18px;cursor:pointer;font-weight:700;list-style:none}.fold summary:after{content:"＋";float:right;color:var(--accent)}.fold[open] summary:after{content:"－"}.fold .fold-body{padding:0 18px 18px}fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}legend{font-weight:700;padding:0 5px}label{display:inline-flex;align-items:center;gap:6px;margin:4px 12px 4px 0;font-size:13px}input{accent-color:var(--accent)}button{cursor:pointer;border:1px solid var(--line);border-radius:99px;background:var(--soft);padding:8px 13px;color:var(--ink);font:inherit}button.primary{background:var(--accent);color:white;border-color:var(--accent)}footer{max-width:1040px;margin:16px auto;padding:18px;color:var(--muted);font-size:12px}
+.atlas{display:grid;grid-template-columns:minmax(260px,1fr) minmax(230px,.75fr);gap:16px;align-items:center}.hand-stage{background:radial-gradient(ellipse at 50% 44%,#f9e9d9,#efe0d0 70%);border:1px solid #dfc9b4;border-radius:16px;padding:8px}.hand-svg{width:100%;max-height:530px;display:block;transition:transform .25s}.hand-svg.left{transform:scaleX(-1)}.hand-shape{fill:url(#skinGrad);stroke:#a66e4d;stroke-width:2.4;stroke-linejoin:round}.hand-shadow{fill:none;stroke:#c38b69;stroke-width:2;opacity:.5}.crease{fill:none;stroke:#a96f51;stroke-width:2.5;stroke-linecap:round;opacity:.9}.crease.fine{stroke:#bd8766;stroke-width:1.25;opacity:.85}.palm-line{fill:none;stroke:#89533c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;cursor:pointer;transition:stroke-width .15s}.palm-line:hover,.palm-line:focus{stroke:#c04e35;stroke-width:7;outline:none}.hand-actions{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:8px}.hand-actions button[aria-pressed=true]{background:var(--accent);color:#fff}.hint{font-size:12px;color:var(--muted)}.readout{border:1px solid var(--line);background:#faf5ee;border-radius:14px;padding:15px;min-height:130px}.readout h3{margin:0 0 6px;color:var(--accent)}.line-list{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.line-list button{border-radius:10px;text-align:left;font-size:12px;background:#fffaf4}.result{display:none;margin-top:14px;border:1px solid #d9c6b1;border-radius:14px;background:#faf5ee;padding:15px}.result.show{display:block}.result h3{margin:0 0 7px}.result ul{margin:7px 0;padding-left:20px}.result .tag{display:inline-block;border-radius:99px;padding:3px 8px;margin:3px;background:#efe2d4;font-size:12px}
+@media(max-width:720px){header{padding:22px 14px 16px}.atlas{grid-template-columns:1fr}.hand-svg{max-height:440px}section,.fold{margin:10px 8px;padding:16px 12px}.fold{padding:0}.fold summary{padding:13px}.fold .fold-body{padding:0 12px 14px}.line-list{grid-template-columns:1fr 1fr}table{display:block;overflow-x:auto}th,td{min-width:112px}}
+body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:#494036;--soft:#342b23;--accent:#d4a17c;color-scheme:dark}body.auto-dark header{background:#29221c}body.auto-dark .hand-stage{background:radial-gradient(ellipse,#49382c,#28211c)}body.auto-dark .hand-shape{fill:#b9825e;stroke:#dfae8b}body.auto-dark .readout,body.auto-dark .result{background:#2b241e}body.auto-dark .line-list button{background:#2b241e;color:var(--ink)}
 </style></head>
 <body>
 <header>
@@ -32,27 +33,35 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <div class="toolbar"><span class="eyebrow">INTERACTIVE PALM ATLAS</span><span class="subnote">点击掌心编号查看掌纹介绍</span></div>
 <div class="diagram-tabs"><button type="button" id="linesTab" aria-pressed="true">主要掌纹</button><button type="button" id="mountsTab" aria-pressed="false">九大掌丘</button><button type="button" id="themeToggle">切换明暗</button></div>
 <div class="hero-grid"><div class="palm-card">
-<svg class="palm-svg" id="lineMap" viewBox="0 0 520 590" role="img" aria-label="手掌轮廓及掌纹位置示意图">
-<path class="palm-fill" d="M154 525 Q133 500 122 455 L72 338 Q58 304 77 287 Q96 273 115 302 L151 363 L133 190 Q129 154 151 148 Q176 142 182 180 L201 316 L205 91 Q207 53 232 53 Q258 53 260 92 L269 304 L285 115 Q289 78 314 82 Q338 86 336 123 L326 315 L354 173 Q362 138 386 146 Q411 154 402 190 L370 358 Q403 329 426 347 Q450 366 428 395 L371 487 Q350 526 308 540 Q220 565 154 525Z"/>
-<path class="palm-shade" d="M151 363 Q178 407 200 441 M370 358 Q345 401 326 437 M181 180 Q190 205 193 242 M260 92 Q267 160 269 304"/>
-<path class="palm-line" d="M151 288 Q198 294 241 290 Q302 283 371 298"/>
-<path class="palm-line" d="M148 316 Q207 328 257 352 Q305 374 352 415"/>
-<path class="palm-line" d="M157 291 Q133 350 146 415 Q161 480 226 513"/>
-<path class="palm-line" d="M260 500 Q266 443 267 392 Q270 340 272 300"/>
-<path class="palm-line minor" d="M340 455 Q360 424 371 392 M365 285 Q380 266 394 252 M112 430 Q131 440 146 455 M188 460 Q206 476 219 495 M382 240 Q399 235 415 241"/>
-<g class="hotspot" tabindex="0" role="button" data-key="heart"><circle cx="384" cy="286" r="17"/><text x="384" y="286">1</text></g><g class="hotspot" tabindex="0" role="button" data-key="head"><circle cx="247" cy="349" r="17"/><text x="247" y="349">2</text></g><g class="hotspot" tabindex="0" role="button" data-key="life"><circle cx="145" cy="411" r="17"/><text x="145" y="411">3</text></g><g class="hotspot" tabindex="0" role="button" data-key="fate"><circle cx="270" cy="432" r="17"/><text x="270" y="432">4</text></g><g class="hotspot" tabindex="0" role="button" data-key="sun"><circle cx="347" cy="461" r="17"/><text x="347" y="461">5</text></g><g class="hotspot" tabindex="0" role="button" data-key="marriage"><circle cx="413" cy="267" r="17"/><text x="413" y="267">6</text></g>
-<text x="260" y="579" text-anchor="middle" font-size="12" fill="#79583f">手腕方向</text></svg>
-<svg class="palm-svg" id="mountMap" viewBox="0 0 520 590" role="img" aria-label="九大掌丘分布示意图" style="display:none">
-<path class="palm-fill" d="M154 525 Q133 500 122 455 L72 338 Q58 304 77 287 Q96 273 115 302 L151 363 L133 190 Q129 154 151 148 Q176 142 182 180 L201 316 L205 91 Q207 53 232 53 Q258 53 260 92 L269 304 L285 115 Q289 78 314 82 Q338 86 336 123 L326 315 L354 173 Q362 138 386 146 Q411 154 402 190 L370 358 Q403 329 426 347 Q450 366 428 395 L371 487 Q350 526 308 540 Q220 565 154 525Z"/>
-<ellipse cx="176" cy="387" rx="48" ry="73" fill="#c58d68" opacity=".55"/><ellipse cx="340" cy="398" rx="36" ry="56" fill="#c58d68" opacity=".45"/><ellipse cx="213" cy="305" rx="38" ry="28" fill="#d5a17b" opacity=".55"/><ellipse cx="268" cy="303" rx="37" ry="27" fill="#d5a17b" opacity=".55"/><ellipse cx="322" cy="304" rx="34" ry="27" fill="#d5a17b" opacity=".55"/><ellipse cx="378" cy="306" rx="28" ry="27" fill="#d5a17b" opacity=".55"/><ellipse cx="257" cy="409" rx="52" ry="54" fill="#d5a17b" opacity=".35"/>
-<g class="mount-label"><text x="177" y="383">金星丘</text><text x="340" y="395">月丘</text><text x="212" y="307">木星丘</text><text x="269" y="305">土星丘</text><text x="322" y="306">太阳丘</text><text x="379" y="308">水星丘</text><text x="258" y="414">火星平原</text><text x="112" y="327">第一火星丘</text><text x="398" y="354">第二火星丘</text></g><text x="260" y="579" text-anchor="middle" font-size="12" fill="#79583f">手腕方向</text></svg></div>
+<div class="hand-actions"><button type="button" id="rightHand" aria-pressed="true">右手预览</button><button type="button" id="leftHand" aria-pressed="false">左手预览</button><button type="button" id="themeToggle">明暗切换</button></div>
+<div class="atlas"><div class="hand-stage">
+<svg class="hand-svg" id="anatomyHand" viewBox="0 0 520 650" role="img" aria-label="带有主要掌纹与皮肤褶皱细节的手掌图">
+<defs><linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d5b8"/><stop offset=".48" stop-color="#e9b995"/><stop offset="1" stop-color="#d99e7b"/></linearGradient><radialGradient id="palmLight"><stop offset="0" stop-color="#f5d2b4" stop-opacity=".85"/><stop offset="1" stop-color="#c98c68" stop-opacity="0"/></radialGradient><filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<ellipse cx="260" cy="620" rx="112" ry="16" fill="#98775e" opacity=".16" filter="url(#softShadow)"/>
+<!-- realistic hand silhouette: five fingers, palm, thumb and wrist -->
+<path class="hand-shape" d="M151 590 Q137 571 130 542 L112 478 Q104 451 87 426 Q67 397 49 365 Q34 338 49 322 Q65 306 82 323 L132 378 L121 194 Q119 165 141 159 Q164 153 173 181 L193 337 L190 91 Q190 53 216 48 Q245 43 251 80 L263 326 L275 112 Q278 75 305 74 Q333 74 335 111 L332 337 L356 165 Q361 132 388 137 Q416 143 409 178 L381 378 L407 335 Q423 310 445 324 Q467 339 452 367 L409 456 Q393 487 390 521 Q388 566 361 592 Q323 625 255 625 Q188 625 151 590Z"/>
+<path class="hand-shadow" d="M155 578 Q176 604 224 607 Q311 615 363 579 M143 381 Q163 411 173 447 M382 379 Q360 414 349 449 M173 181 Q182 211 183 248 M251 81 Q259 147 263 218 M335 112 Q340 184 332 253"/>
+<ellipse cx="254" cy="425" rx="126" ry="150" fill="url(#palmLight)"/>
+<!-- finger joints and natural creases -->
+<g class="crease fine"><path d="M123 184 Q148 174 169 186 M194 109 Q218 101 246 111 M279 133 Q304 123 330 134 M361 187 Q383 179 405 190"/><path d="M128 215 Q151 208 173 218 M195 144 Q219 138 247 148 M279 167 Q305 159 332 170 M356 218 Q381 210 401 221"/><path d="M144 266 Q160 259 178 267 M198 211 Q221 205 249 215 M278 230 Q304 223 330 232 M350 280 Q372 272 391 281"/><path d="M100 351 Q113 344 128 355 M398 350 Q416 342 431 354"/></g>
+<g class="crease"><path d="M154 382 Q190 366 225 377 M291 378 Q333 361 369 382"/><path d="M145 425 Q169 444 189 473 M365 423 Q343 450 330 482"/><path d="M197 512 Q251 533 310 511 M177 548 Q250 568 329 546"/><path d="M129 474 Q149 487 166 510 M380 477 Q360 493 347 515"/></g>
+<!-- principal palm lines are clickable -->
+<path class="palm-line" data-line="heart" tabindex="0" role="button" aria-label="感情线" d="M139 345 Q190 350 237 347 Q302 339 374 355"/>
+<path class="palm-line" data-line="head" tabindex="0" role="button" aria-label="智慧线" d="M139 379 Q192 385 241 408 Q293 430 356 470"/>
+<path class="palm-line" data-line="life" tabindex="0" role="button" aria-label="生命线" d="M148 361 Q119 413 133 475 Q145 541 218 579"/>
+<path class="palm-line" data-line="fate" tabindex="0" role="button" aria-label="命运线" d="M263 568 Q260 509 267 455 Q271 405 269 365"/>
+<path class="palm-line fine" data-line="sun" tabindex="0" role="button" aria-label="太阳线" d="M337 550 Q348 505 350 462 Q351 426 358 399"/>
+<path class="palm-line fine" data-line="marriage" tabindex="0" role="button" aria-label="婚姻线" d="M409 292 Q429 286 448 295"/>
+<g class="crease fine"><path d="M109 394 Q122 412 133 421 M116 412 Q128 429 139 438 M393 398 Q409 408 423 407 M388 416 Q403 428 418 428"/><path d="M214 588 Q252 598 293 588 M232 601 Q258 608 285 600"/></g>
+</svg></div>
+<div><div class="readout" id="palmInfo" aria-live="polite"><h3>掌纹图解</h3><p>点击手掌上的深色主线，查看位置与传统名称。切换左右手可预览镜像方向。</p></div>
+<div class="line-list"><button data-line="heart">感情线</button><button data-line="head">智慧线</button><button data-line="life">生命线</button><button data-line="fate">命运线</button><button data-line="sun">太阳线</button><button data-line="marriage">婚姻线</button></div><p class="hint">这是细节化的矢量教学插图，仍是示意图，不是你的真实手纹照片。传统掌纹说法仅供文化阅读。</p></div></div></div>
 <div class="diagram-side"><div class="info-panel" id="palmInfo" aria-live="polite"><span class="eyebrow">PALM LINE GUIDE</span><h3>选择一条掌纹</h3><p>点击左侧手掌上的编号，或使用下方名称按钮。图形为教学用矢量示意。</p></div>
 <div class="legend"><button type="button" data-key="heart">① 感情线</button><button type="button" data-key="head">② 智慧线</button><button type="button" data-key="life">③ 生命线</button><button type="button" data-key="fate">④ 命运线</button><button type="button" data-key="sun">⑤ 太阳线</button><button type="button" data-key="marriage">⑥ 婚姻线</button></div><p class="subnote">图形为教学用矢量示意，不代表每个人的真实掌纹。掌纹不能科学预测寿命、健康、财富或婚姻。</p></div></div>
 <p>这是便于理解位置的文字示意图，不是标准测量图。掌纹形态因人而异，光线、角度、皮肤干湿和观察方式都会影响辨认。</p>
 </section>
 
-<section id="main-lines">
-<h2>二、主要掌纹图解</h2>
+<details class="fold" id="main-lines"><summary>二、主要掌纹图解</summary><div class="fold-body">
 <table border="1" cellpadding="6">
 <tr><th>名称／别称</th><th>位置与辨认方式</th><th>白话解释及传统象征</th></tr>
 <tr><td>生命线</td><td>从拇指、食指之间附近起，弧绕拇指根部向掌根延伸。</td><td>像围住拇指根部的一条弧线。传统上象征生活活力、节奏与适应力；长短深浅不能判断寿命。</td></tr>
@@ -73,10 +82,9 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <tr><td>鱼形纹／鱼纹</td><td>局部纹路组合成类似鱼形的轮廓。</td><td>几条线围出像鱼的形状。部分民俗流派视为吉祥符号，辨认很主观。</td></tr>
 <tr><td>神秘十字／灵性十字</td><td>传统上指掌心特定区域出现独立十字纹。</td><td>两条短线交叉。民俗上象征神秘学兴趣或信念，不证明超自然能力。</td></tr>
 </table>
-</section>
+</div></details>
 
-<section id="minor-lines">
-<h2>三、辅助纹线与特殊线名词</h2>
+<details class="fold" id="minor-lines"><summary>三、辅助纹线与特殊线名词</summary><div class="fold-body">
 <table border="1" cellpadding="6">
 <tr><th>名称</th><th>位置／白话说明</th><th>传统说法（非科学结论）</th></tr>
 <tr><td>所罗门环</td><td>食指根部下方的弧形纹。</td><td>象征理解力、观察力或教导意愿。</td></tr>
@@ -93,10 +101,9 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <tr><td>火星平原纹</td><td>掌心中央区域出现的横纹、网纹或交叉纹。</td><td>传统上联系冲突处理、行动与承压方式。</td></tr>
 <tr><td>双重生命线</td><td>生命线旁出现一条较长、近似平行的辅助线。</td><td>旧说象征支持、韧性或保护，不是寿命加倍。</td></tr>
 </table>
-</section>
+</div></details>
 
-<section id="patterns">
-<h2>四、纹路形态分类大全</h2>
+<details class="fold" id="patterns"><summary>四、纹路形态分类大全</summary><div class="fold-body">
 <table border="1" cellpadding="6">
 <tr><th>纹型</th><th>如何辨认</th><th>民俗中的常见白话解释</th></tr>
 <tr><td>深长纹</td><td>线条清楚、连续、明显。</td><td>某种象征主题较突出。</td></tr>
@@ -127,10 +134,9 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <tr><td>双重纹</td><td>主线旁有一条相似的伴随线。</td><td>象征辅助或加强某种主题。</td></tr>
 <tr><td>交错纹</td><td>多条线互相穿插。</td><td>象征经历复杂或多任务并行。</td></tr>
 </table>
-</section>
+</div></details>
 
-<section id="mounts">
-<h2>五、九大掌丘与掌心区域</h2>
+<details class="fold" id="mounts"><summary>五、九大掌丘与掌心区域</summary><div class="fold-body">
 <table border="1" cellpadding="6">
 <tr><th>名称</th><th>位置</th><th>白话与传统象征</th></tr>
 <tr><td>木星丘</td><td>食指根部下方。</td><td>目标、领导意愿、进取心和自我要求。</td></tr>
@@ -143,10 +149,9 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <tr><td>金星丘</td><td>拇指根部环绕区域。</td><td>活力、亲和、热情与人际联系。</td></tr>
 <tr><td>月丘</td><td>小指侧掌缘下半部。</td><td>想象、感受、旅行与变化。</td></tr>
 </table>
-</section>
+</div></details>
 
-<section id="topics">
-<h2>六、按人生主题阅读传统掌相</h2>
+<details class="fold" id="topics"><summary>六、按人生主题阅读传统掌相</summary><div class="fold-body">
 <h3>1. 财运、财富与资源管理</h3>
 <p>传统手相常把太阳线、水星丘短竖纹、命运线和掌丘放在一起讨论。太阳线清楚，旧说常解释为容易获得认可；水星丘有竖纹，旧说常联系沟通、交易或商业能力；命运线连续，旧说常联系做事有持续性。</p>
 <ul>
@@ -216,75 +221,19 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <li><strong>出行：</strong>旧说常观察月丘和旅行线，象征探索、迁移或环境变化。</li>
 </ul>
 <p>以上都是民俗象征，实际表现仍要看学习、练习、沟通和真实环境。</p>
-</section>
+</div></details>
 
 <section id="selector">
 <h2>七、掌纹自查与相似纹路选择</h2>
 <p>可勾选与你观察到的形态相似的项目。此表是记录工具，不会据此计算命运，也不收集或上传任何信息。</p>
-<form>
-<fieldset>
-<legend>观察哪只手</legend>
-<label><input type="radio" name="hand"> 左手</label>
-<label><input type="radio" name="hand"> 右手</label>
-<label><input type="radio" name="hand"> 双手对照</label>
-</fieldset>
-<fieldset>
-<legend>生命线</legend>
-<label><input type="checkbox"> 深长连续</label>
-<label><input type="checkbox"> 浅淡</label>
-<label><input type="checkbox"> 弧度较大</label>
-<label><input type="checkbox"> 有分支</label>
-<label><input type="checkbox"> 有断续</label>
-<label><input type="checkbox"> 旁边有平行辅助线</label>
-</fieldset>
-<fieldset>
-<legend>智慧线</legend>
-<label><input type="checkbox"> 偏直</label>
-<label><input type="checkbox"> 向下弯</label>
-<label><input type="checkbox"> 较长</label>
-<label><input type="checkbox"> 较短</label>
-<label><input type="checkbox"> 末端分叉</label>
-<label><input type="checkbox"> 有岛纹或链状纹</label>
-</fieldset>
-<fieldset>
-<legend>感情线</legend>
-<label><input type="checkbox"> 偏直</label>
-<label><input type="checkbox"> 弧度大</label>
-<label><input type="checkbox"> 末端分叉</label>
-<label><input type="checkbox"> 链状</label>
-<label><input type="checkbox"> 有细支线</label>
-<label><input type="checkbox"> 有断续</label>
-</fieldset>
-<fieldset>
-<legend>命运线、太阳线与水星线</legend>
-<label><input type="checkbox"> 命运线明显</label>
-<label><input type="checkbox"> 命运线浅淡或断续</label>
-<label><input type="checkbox"> 命运线多条或分叉</label>
-<label><input type="checkbox"> 太阳线明显</label>
-<label><input type="checkbox"> 太阳线短或多条</label>
-<label><input type="checkbox"> 水星／健康线明显</label>
-<label><input type="checkbox"> 水星／健康线不明显</label>
-</fieldset>
-<fieldset>
-<legend>婚姻线、辅助线与特殊纹</legend>
-<label><input type="checkbox"> 婚姻线明显</label>
-<label><input type="checkbox"> 多条短细纹</label>
-<label><input type="checkbox"> 金星带</label>
-<label><input type="checkbox"> 旅行线</label>
-<label><input type="checkbox"> 直觉线</label>
-<label><input type="checkbox"> 所罗门环</label>
-<label><input type="checkbox"> 土星环</label>
-<label><input type="checkbox"> 十字纹</label>
-<label><input type="checkbox"> 星纹</label>
-<label><input type="checkbox"> 三角纹</label>
-<label><input type="checkbox"> 方格纹</label>
-<label><input type="checkbox"> 网格纹</label>
-<label><input type="checkbox"> 岛纹</label>
-<label><input type="checkbox"> 鱼形纹</label>
-<label><input type="checkbox"> 通贯掌纹／悉尼线</label>
-</fieldset>
-<p><button type="reset">清空选择</button></p>
-</form>
+<form id="palmCheck">
+<fieldset><legend>观察哪只手</legend><label><input type="radio" name="hand" value="左手">左手</label><label><input type="radio" name="hand" value="右手" checked>右手</label><label><input type="radio" name="hand" value="双手对照">双手对照</label></fieldset>
+<fieldset><legend>生命线</legend><label><input type="checkbox" name="life" value="深长连续">深长连续</label><label><input type="checkbox" name="life" value="浅淡">浅淡</label><label><input type="checkbox" name="life" value="弧度明显">弧度明显</label><label><input type="checkbox" name="life" value="有分支">有分支</label><label><input type="checkbox" name="life" value="有断续">有断续</label><label><input type="checkbox" name="life" value="有平行辅助线">有平行辅助线</label></fieldset>
+<fieldset><legend>智慧线</legend><label><input type="checkbox" name="head" value="偏直">偏直</label><label><input type="checkbox" name="head" value="向下弯">向下弯</label><label><input type="checkbox" name="head" value="较长">较长</label><label><input type="checkbox" name="head" value="较短">较短</label><label><input type="checkbox" name="head" value="末端分叉">末端分叉</label><label><input type="checkbox" name="head" value="有岛纹或链状纹">有岛纹或链状纹</label></fieldset>
+<fieldset><legend>感情线</legend><label><input type="checkbox" name="heart" value="偏直">偏直</label><label><input type="checkbox" name="heart" value="弧度明显">弧度明显</label><label><input type="checkbox" name="heart" value="末端分叉">末端分叉</label><label><input type="checkbox" name="heart" value="链状">链状</label><label><input type="checkbox" name="heart" value="有细支线">有细支线</label><label><input type="checkbox" name="heart" value="有断续">有断续</label></fieldset>
+<fieldset><legend>辅助线与特殊纹</legend><label><input type="checkbox" name="extra" value="命运线明显">命运线明显</label><label><input type="checkbox" name="extra" value="命运线断续或浅淡">命运线断续或浅淡</label><label><input type="checkbox" name="extra" value="太阳线明显">太阳线明显</label><label><input type="checkbox" name="extra" value="婚姻线明显">婚姻线明显</label><label><input type="checkbox" name="extra" value="金星带">金星带</label><label><input type="checkbox" name="extra" value="旅行线">旅行线</label><label><input type="checkbox" name="extra" value="十字纹">十字纹</label><label><input type="checkbox" name="extra" value="星纹或三角纹">星纹或三角纹</label><label><input type="checkbox" name="extra" value="网格纹">网格纹</label><label><input type="checkbox" name="extra" value="通贯掌纹">通贯掌纹</label></fieldset>
+<div class="hand-actions"><button class="primary" type="button" id="makeReading">生成我的掌纹阅读</button><button type="reset">清空重选</button></div>
+<div class="result" id="readingResult" aria-live="polite"></div></form>
 <p><strong>记录建议：</strong>先确认纹路所在位置，再判断是连续、断续、分叉、链状还是交叉。不要仅凭一个小纹路下结论。</p>
 </section>
 
@@ -340,5 +289,5 @@ body.auto-dark{--bg:#171513;--paper:#211e1a;--ink:#eee5da;--muted:#b4a797;--line
 <p><strong>内容边界：</strong>本站为传统手相术语与民俗观点的整理，不构成科学结论、医疗诊断、心理评估、财务建议或人生预测。请勿据此决定治疗、投资、婚恋、就业或其他重大事项。</p>
 <p>掌纹志 · 传统文化学习与趣味阅读</p>
 </footer>
-<script>(()=>{const info={heart:["感情线","位于手指根部下方，传统上象征情感表达与人际相处。"],head:["智慧线","横向或斜向穿过掌心，传统上联系思考方式、学习习惯与决策风格。"],life:["生命线","从拇指与食指之间附近起，弧绕拇指根部向掌根延伸。它不是寿命刻度。"],fate:["命运线","常从掌根或掌心向中指方向延伸，传统上象征人生方向与责任感。"],sun:["太阳线","常见于无名指下方，传统上联系创作、表现与成果认可。"],marriage:["婚姻线","位于小指根部下方的手掌侧边，条数不能代表结婚次数。"]};const panel=document.getElementById("palmInfo");function choose(k){if(!info[k])return;panel.innerHTML='<span class="eyebrow">TRADITIONAL GLOSSARY</span><h3>'+info[k][0]+'</h3><p>'+info[k][1]+'</p>';}document.querySelectorAll("[data-key]").forEach(el=>{el.addEventListener("click",()=>choose(el.dataset.key));el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose(el.dataset.key);}})});const line=document.getElementById("lineMap"),mount=document.getElementById("mountMap"),lt=document.getElementById("linesTab"),mt=document.getElementById("mountsTab");lt.addEventListener("click",()=>{line.style.display="block";mount.style.display="none";lt.setAttribute("aria-pressed","true");mt.setAttribute("aria-pressed","false");});mt.addEventListener("click",()=>{line.style.display="none";mount.style.display="block";lt.setAttribute("aria-pressed","false");mt.setAttribute("aria-pressed","true");panel.innerHTML='<span class="eyebrow">PALM MOUNTS</span><h3>九大掌丘</h3><p>观察掌心周围各区域的传统名称。掌丘隆起程度不代表能力或命运。</p>';});document.getElementById("themeToggle").addEventListener("click",()=>document.body.classList.toggle("auto-dark"));})();</script></body>
+<script>(()=>{const details={heart:["感情线","小指侧向食指或中指方向延伸的上方横线。传统手相把它作为情感表达、人际相处的象征，不代表感情结果。"],head:["智慧线","横向或斜向穿过掌心。传统上联系思考、学习习惯与决策风格，不能判断智力。"],life:["生命线","从拇指与食指之间附近起，弧绕拇指根部向掌根延伸。线长短、深浅都不能预测寿命或健康。"],fate:["命运线","常从掌根或掌心向中指方向延伸。传统上象征人生方向与责任感，不决定事业成败。"],sun:["太阳线","常见于无名指下方，传统上联系创作、表现与成果认可。"],marriage:["婚姻线","小指根部下方掌缘的短横纹。条数不能代表婚姻次数或关系质量。"]};const panel=document.getElementById("palmInfo");function pick(k){const d=details[k];if(d)panel.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p>';}document.querySelectorAll("[data-line]").forEach(el=>{el.addEventListener("click",()=>pick(el.dataset.line));el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el.dataset.line);}})});const hand=document.getElementById("anatomyHand"),rh=document.getElementById("rightHand"),lh=document.getElementById("leftHand");function setHand(side){hand.classList.toggle("left",side==="left");rh.setAttribute("aria-pressed",String(side==="right"));lh.setAttribute("aria-pressed",String(side==="left"));}rh.addEventListener("click",()=>setHand("right"));lh.addEventListener("click",()=>setHand("left"));document.getElementById("themeToggle").addEventListener("click",()=>document.body.classList.toggle("auto-dark"));document.getElementById("makeReading").addEventListener("click",()=>{const form=document.getElementById("palmCheck"),out=document.getElementById("readingResult"),groups=[["life","生命线"],["head","智慧线"],["heart","感情线"],["extra","辅助纹"]],chosen=[];for(const [name,title] of groups){const vals=[...form.querySelectorAll('input[name="'+name+'"]:checked')].map(x=>x.value);if(vals.length)chosen.push({title,vals});}const side=form.querySelector('input[name="hand"]:checked')?.value||"未选择";if(!chosen.length){out.classList.add("show");out.innerHTML="<h3>还没有选择纹路</h3><p>先勾选你实际观察到的特征，再生成阅读结果。无需全部填写。</p>";out.scrollIntoView({behavior:"smooth",block:"nearest"});return;}const interpretations={life:"生命线在传统文化中常被用来谈生活节奏与活力象征。线条形态不能推断寿命或身体状况。",head:"智慧线在传统文化中常被用来谈思考习惯与处理问题的风格。它不能测量智力或学习能力。",heart:"感情线在传统文化中常被用来谈情感表达与相处方式。它不能预测恋爱、婚姻或他人的感情。",extra:"辅助纹的名称和解释因流派而异，适合作为民俗图谱观察，不代表财富、职位或未来事件。"};let markup="<h3>你的掌纹观察结果</h3><p><strong>观察手：</strong>"+side+"</p><p>你记录了 "+chosen.length+" 类纹路特征：</p>";for(const item of chosen){markup+="<div><strong>"+item.title+"</strong><p>"+item.vals.join("、")+"</p><p>"+interpretations[item.title==="生命线"?"life":item.title==="智慧线"?"head":item.title==="感情线"?"heart":"extra"]+"</p></div>";}markup+='<p><strong>整体小结：</strong>本次记录显示你观察到了'+chosen.map(x=>x.title).join("、")+'等区域。可以把它作为传统手相术语学习记录，而不是对性格、命运或现实结果的判断。</p><p class="hint">说明：这份结果由你勾选的描述自动整理，不是医学、心理或科学测评，也不会上传你的选择。</p>';out.innerHTML=markup;out.classList.add("show");out.scrollIntoView({behavior:"smooth",block:"nearest"});});document.getElementById("palmCheck").addEventListener("reset",()=>{setTimeout(()=>{const out=document.getElementById("readingResult");out.classList.remove("show");out.innerHTML="";},0);});})();</script></body>
 </html>
