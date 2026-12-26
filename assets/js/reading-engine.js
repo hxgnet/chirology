@@ -46,9 +46,13 @@
     output.classList.add("show");
     output.innerHTML = "<h3>正在整理资料</h3><p>正在读取你选择的分类资料……</p>";
     try {
-      const [manifest, comboData] = await Promise.all([
+      const [manifest, comboData, chineseHistory, cheiroHistory, daleHistory, symbolHistory] = await Promise.all([
         load("database/manifest.json"),
-        load("database/combinations.json")
+        load("database/combinations.json"),
+        load("database/history/chinese-classics.json"),
+        load("database/history/cheiro-1916.json"),
+        load("database/history/dale-1895.json"),
+        load("database/history/ancient-symbols.json")
       ]);
       const datasets = await Promise.all(selected.map(x=>load("database/"+x.key+".json")));
       const byKey = Object.fromEntries(selected.map((x,i)=>[x.key,datasets[i]]));
@@ -96,6 +100,29 @@
         }
         html += section("跨类别组合阅读（"+matches.length+" 组）",body);
       }
+
+      const historyDocs = [chineseHistory, cheiroHistory, daleHistory, symbolHistory];
+      let historyBody = '<p>以下专题是历史文献摘要，不是对你个人命运的断语。古代中国掌中有文、敦煌相书、清代类书与近代西方掌线体系属于不同传统，不能强行合并成一套古法。</p>';
+      for (const doc of historyDocs) {
+        historyBody += '<h5>'+esc(doc.title)+'</h5>';
+        if (doc.scope) historyBody += '<p>'+esc(doc.scope)+'</p>';
+        if (doc.period) historyBody += para("年代与文献背景",doc.period);
+        if (doc.author) historyBody += para("作者",doc.author);
+        const chapters = doc.chapters || doc.sections || [];
+        for (const chapter of chapters) {
+          const heading = chapter.heading || chapter.name || chapter.chapter || chapter.topic || "专题";
+          historyBody += '<h6>'+esc(heading)+'</h6>';
+          for (const key of ["details","interpretive_note","interpretive_history","reading","critical","historical_content","modern_handling","recording_method"]) {
+            if (chapter[key]) historyBody += para(key==="details"||key==="historical_content"?"历史记载":key==="reading"||key==="modern_handling"?"观察应用":key==="critical"?"史料辨析":key==="recording_method"?"记录方法":"解说",chapter[key]);
+          }
+          if (chapter.topics) historyBody += para("本章主题",chapter.topics.join("、"));
+          if (chapter.historical_forms) historyBody += para("传统图形",chapter.historical_forms.join("；"));
+        }
+        if (doc.source) historyBody += '<p><a href="'+esc(doc.source)+'" target="_blank" rel="noopener noreferrer">查看该书原始资料</a></p>';
+        if (doc.critical_note) historyBody += para("阅读提醒",doc.critical_note);
+        if (doc.source_criticism) historyBody += para("史料辨析",doc.source_criticism.join("；"));
+      }
+      html += section("古代与近代手相文献详解",historyBody);
 
       let sourceIds = new Set();
       for (const data of datasets) for (const id of data.sources) sourceIds.add(id);
