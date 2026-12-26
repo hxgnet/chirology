@@ -131,6 +131,42 @@
       "url": "https://www.gutenberg.org/files/79203/79203-h/79203-h.htm",
       "role": "补充早期英语手相书的掌线、手指与掌丘分类，可用于观点比较。",
       "warning": "部分文本包含对健康、暴力和命运的过时断言；网站只提取术语史，不保留伤害性预言。"
+    },
+    {
+      "id": "zuozhuan-research",
+      "title": "《左传》掌中有文故事及相关文献研究",
+      "author": "《左传》文本；现代文献研究",
+      "year": "先秦叙事／现代研究",
+      "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/a018ce66-2867-4879-ae12-ca4480afc07e.pdf",
+      "role": "核对仲子、季友、叔虞等掌中有文故事及其象征叙事。",
+      "warning": "祥瑞叙事与文字附会，不是掌纹预测能力的证据。"
+    },
+    {
+      "id": "dunhuang-palm",
+      "title": "敦煌相面术的文化解读：掌纹与足纹",
+      "author": "刘瑞明",
+      "year": 2013,
+      "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/a018ce66-2867-4879-ae12-ca4480afc07e.pdf",
+      "role": "研究敦煌伯2797号相书中掌纹分类、文字纹和图形纹的文化背景。",
+      "warning": "学术研究讨论的是历史观念，不证明占卜结论。"
+    },
+    {
+      "id": "gujin-tushu-640",
+      "title": "《钦定古今图书集成·艺术典》第640卷",
+      "author": "陈梦雷等编",
+      "year": "清代",
+      "url": "https://zh.wikisource.org/zh-hans/钦定古今图书集成/博物汇编/艺术典/第640卷",
+      "role": "汇录《论手》《许负相手篇》《玉掌图》等相手条目。",
+      "warning": "类书汇编的内容来源年代不同，托名篇章不能直接认定为原作者亲笔。"
+    },
+    {
+      "id": "gujin-tushu-wikisource",
+      "title": "《古今图书集成·艺术典》第640卷原文",
+      "author": "清代类书汇编",
+      "year": "清代",
+      "url": "https://zh.wikisource.org/zh-hans/钦定古今图书集成/博物汇编/艺术典/第640卷",
+      "role": "核对传统手型、指形、掌肉、掌纹与掌中痣等古文条目。",
+      "warning": "文中贵贱等级与吉凶判断属于历史社会观念，不用于现代用户评价。"
     }
   ],
   "interpretation_policy": [
@@ -157,6 +193,30 @@
       "file": "symbols.json",
       "title": "掌纹符号词典",
       "description": "岛形、十字、星形、方格、三角、分叉和平行线等旧式术语。"
+    },
+    {
+      "id": "history-chinese",
+      "file": "history/chinese-classics.json",
+      "title": "中国古代相手文献",
+      "description": "《左传》掌中有文、敦煌伯2797号相书与清代类书相手条目。"
+    },
+    {
+      "id": "history-cheiro",
+      "file": "history/cheiro-1916.json",
+      "title": "Cheiro 1916 年逐章史料",
+      "description": "智慧线、生命线、命运线、太阳线、感情线、掌丘与手型章节摘要。"
+    },
+    {
+      "id": "history-dale",
+      "file": "history/dale-1895.json",
+      "title": "Dale 1895 年印度手相史料",
+      "description": "左右手规则、主线、掌丘、图形符号和整体观察方法。"
+    },
+    {
+      "id": "history-symbols",
+      "file": "history/ancient-symbols.json",
+      "title": "古代掌中图形符号专题",
+      "description": "文字纹、井字、十字、星形、岛形、三角与动物花形的历史术语。"
     }
   ]
 }
