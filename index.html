@@ -17,20 +17,36 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 .atlas{grid-template-columns:minmax(250px,1.05fr) minmax(260px,.95fr);gap:12px;align-items:start}.hand-stage{border-radius:12px;padding:5px}.hand-svg{max-height:470px}.readout{min-height:88px;padding:11px;border-radius:11px}.readout h3{font-size:14px}.readout p{font-size:12px}.line-list{gap:5px;margin-top:7px}.line-list button{padding:6px 9px;border-radius:8px;font-size:11px}.hand-actions{gap:5px;margin-bottom:6px}.hand-actions button,.diagram-tabs button{padding:6px 10px;font-size:12px}.hint{font-size:11px}
 .combined-check{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.check-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}.check-head span{font-size:10px;color:var(--muted)}.combined-check>p{margin:4px 0 7px}.combined-check fieldset{margin:6px 0;padding:6px 8px;border-radius:9px}.combined-check legend{font-size:11px}.combined-check label{margin:2px 8px 2px 0;font-size:11px;gap:4px}.combined-check input{margin:0}.combined-check .hand-actions{margin:8px 0 0}.combined-check button{font-size:11px;padding:6px 10px}.result{margin-top:8px;padding:10px;border-radius:10px;font-size:12px}.result h3{font-size:14px}.result p{margin:4px 0}
 @media(max-width:720px){header{padding:16px 12px 10px}.atlas{grid-template-columns:1fr;gap:9px}.hand-svg{max-height:370px}section,.fold{margin:8px 7px;padding:12px 11px}.fold{padding:0}.fold summary{padding:11px}.fold .fold-body{padding:0 11px 12px}.combined-check{margin-top:10px}.line-list{grid-template-columns:repeat(3,minmax(0,1fr))}.line-list button{text-align:center}.readout{min-height:0}}
+
+.page-nav{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;margin-top:12px;padding:0 0 4px;scrollbar-width:thin}
+.page-nav a{white-space:nowrap;flex:0 0 auto;text-decoration:none;color:var(--muted);border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 11px;font-size:12px}
+.page-nav a.active{background:var(--accent);border-color:var(--accent);color:#fff}
+body>section,body>details{display:none}
+body>section#map,body>section.content-page{display:none}
+body>section#map.page-active,body>section.content-page.page-active{display:block}
+body>footer{display:block}
+.content-page{min-height:55vh}
+.content-page h2{padding-bottom:9px;border-bottom:1px solid var(--line)}
+.page-body{overflow-x:auto}
+.page-body table{min-width:640px}
+@media(max-width:720px){.page-nav a{padding:6px 9px;font-size:11px}.content-page{min-height:65vh}.page-body table{min-width:590px}}
 </style></head>
 <body>
 <header>
 <h1>掌纹志｜手相掌纹百科</h1>
 <p>掌纹图解 · 术语白话词典 · 传统手相民俗解读</p>
 <p><strong>重要说明：</strong>本网站介绍的是传统手相文化与民俗说法，仅供文化学习和娱乐。掌纹不能科学预测寿命、疾病、财富、官职、婚姻或吉凶，也不能代替医学诊断、职业规划与现实判断。不同流派对同一纹路可能有不同解释。</p>
-<nav>
-<a href="#map">掌纹位置图</a> |
-<a href="#main-lines">主要掌纹</a> |
-<a href="#minor-lines">辅助纹线</a> |
-<a href="#patterns">纹路分类</a> |
-<a href="#mounts">九大掌丘</a> |
-<a href="#topics">主题解读</a> |
-<a href="#selector">掌纹自查</a>
+<nav class="page-nav" aria-label="内容页面">
+<a href="#map" class="active">掌纹观察</a>
+<a href="#main-lines">主要掌纹</a>
+<a href="#minor-lines">辅助纹线</a>
+<a href="#patterns">纹路分类</a>
+<a href="#mounts">九大掌丘</a>
+<a href="#topics">主题解读</a>
+<a href="#hand-types">手型分类</a>
+<a href="#combinations">组合纹路</a>
+<a href="#how-to">观察方法</a>
+<a href="#faq">常见问题</a>
 </nav>
 </header>
 <hr>
@@ -98,7 +114,7 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 
 </section>
 
-<details class="fold" id="main-lines"><summary>二、主要掌纹图解</summary><div class="fold-body">
+<section class="content-page" id="main-lines"><h2>主要掌纹图解</h2><div class="page-body">
 <table border="1" cellpadding="6">
 <tr><th>名称／别称</th><th>位置与辨认方式</th><th>白话解释及传统象征</th></tr>
 <tr><td>生命线</td><td>从拇指、食指之间附近起，弧绕拇指根部向掌根延伸。</td><td>像围住拇指根部的一条弧线。传统上象征生活活力、节奏与适应力；长短深浅不能判断寿命。</td></tr>
@@ -119,9 +135,9 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <tr><td>鱼形纹／鱼纹</td><td>局部纹路组合成类似鱼形的轮廓。</td><td>几条线围出像鱼的形状。部分民俗流派视为吉祥符号，辨认很主观。</td></tr>
 <tr><td>神秘十字／灵性十字</td><td>传统上指掌心特定区域出现独立十字纹。</td><td>两条短线交叉。民俗上象征神秘学兴趣或信念，不证明超自然能力。</td></tr>
 </table>
-</div></details>
+</div></section>
 
-<details class="fold" id="minor-lines"><summary>三、辅助纹线与特殊线名词</summary><div class="fold-body">
+<section class="content-page" id="minor-lines"><h2>辅助纹线与特殊线名词</h2><div class="page-body">
 <table border="1" cellpadding="6">
 <tr><th>名称</th><th>位置／白话说明</th><th>传统说法（非科学结论）</th></tr>
 <tr><td>所罗门环</td><td>食指根部下方的弧形纹。</td><td>象征理解力、观察力或教导意愿。</td></tr>
@@ -138,9 +154,9 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <tr><td>火星平原纹</td><td>掌心中央区域出现的横纹、网纹或交叉纹。</td><td>传统上联系冲突处理、行动与承压方式。</td></tr>
 <tr><td>双重生命线</td><td>生命线旁出现一条较长、近似平行的辅助线。</td><td>旧说象征支持、韧性或保护，不是寿命加倍。</td></tr>
 </table>
-</div></details>
+</div></section>
 
-<details class="fold" id="patterns"><summary>四、纹路形态分类大全</summary><div class="fold-body">
+<section class="content-page" id="patterns"><h2>纹路形态分类大全</h2><div class="page-body">
 <table border="1" cellpadding="6">
 <tr><th>纹型</th><th>如何辨认</th><th>民俗中的常见白话解释</th></tr>
 <tr><td>深长纹</td><td>线条清楚、连续、明显。</td><td>某种象征主题较突出。</td></tr>
@@ -171,9 +187,9 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <tr><td>双重纹</td><td>主线旁有一条相似的伴随线。</td><td>象征辅助或加强某种主题。</td></tr>
 <tr><td>交错纹</td><td>多条线互相穿插。</td><td>象征经历复杂或多任务并行。</td></tr>
 </table>
-</div></details>
+</div></section>
 
-<details class="fold" id="mounts"><summary>五、九大掌丘与掌心区域</summary><div class="fold-body">
+<section class="content-page" id="mounts"><h2>九大掌丘与掌心区域</h2><div class="page-body">
 <table border="1" cellpadding="6">
 <tr><th>名称</th><th>位置</th><th>白话与传统象征</th></tr>
 <tr><td>木星丘</td><td>食指根部下方。</td><td>目标、领导意愿、进取心和自我要求。</td></tr>
@@ -186,9 +202,9 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <tr><td>金星丘</td><td>拇指根部环绕区域。</td><td>活力、亲和、热情与人际联系。</td></tr>
 <tr><td>月丘</td><td>小指侧掌缘下半部。</td><td>想象、感受、旅行与变化。</td></tr>
 </table>
-</div></details>
+</div></section>
 
-<details class="fold" id="topics"><summary>六、按人生主题阅读传统掌相</summary><div class="fold-body">
+<section class="content-page" id="topics"><h2>按人生主题阅读传统掌相</h2><div class="page-body">
 <h3>1. 财运、财富与资源管理</h3>
 <p>传统手相常把太阳线、水星丘短竖纹、命运线和掌丘放在一起讨论。太阳线清楚，旧说常解释为容易获得认可；水星丘有竖纹，旧说常联系沟通、交易或商业能力；命运线连续，旧说常联系做事有持续性。</p>
 <ul>
@@ -258,12 +274,11 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <li><strong>出行：</strong>旧说常观察月丘和旅行线，象征探索、迁移或环境变化。</li>
 </ul>
 <p>以上都是民俗象征，实际表现仍要看学习、练习、沟通和真实环境。</p>
-</div></details>
+</div></section>
 
 
 
-<section>
-<h2>八、手型与手指的传统分类</h2>
+<section class="content-page" id="hand-types"><h2>手型与手指的传统分类</h2>
 <table border="1" cellpadding="6">
 <tr><th>名称</th><th>外形白话说明</th><th>传统象征</th></tr>
 <tr><td>土型手</td><td>掌形偏方，手指相对较短。</td><td>务实、重视稳定与具体事务。</td></tr>
@@ -276,8 +291,7 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 </table>
 </section>
 
-<section>
-<h2>九、常见组合纹路的民俗解释</h2>
+<section class="content-page" id="combinations"><h2>常见组合纹路的民俗解释</h2>
 <table border="1" cellpadding="6">
 <tr><th>组合形态</th><th>旧说白话解释</th><th>理性提醒</th></tr>
 <tr><td>命运线与太阳线都明显</td><td>象征持续投入并希望成果被认可。</td><td>不能保证升职、成名或发财。</td></tr>
@@ -289,8 +303,7 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 </table>
 </section>
 
-<section>
-<h2>十、如何观察自己的掌纹</h2>
+<section class="content-page" id="how-to"><h2>如何观察自己的掌纹</h2>
 <ol>
 <li>在自然光下放松手掌，不要刻意绷紧或用力张开手指。</li>
 <li>先找三大主线：生命线、智慧线、感情线，再观察命运线、太阳线等辅助线。</li>
@@ -300,8 +313,7 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 </ol>
 </section>
 
-<section>
-<h2>十一、常见问题</h2>
+<section class="content-page" id="faq"><h2>常见问题</h2>
 <h3>没有命运线，是不是没有事业？</h3><p>不是。命运线并非人人明显，也不能决定有没有工作、事业或成就。</p>
 <h3>生命线短，是不是寿命短？</h3><p>不是。生命线长短不能预测寿命，它是皮肤褶皱，不是生命倒计时。</p>
 <h3>健康线明显，是不是身体不好？</h3><p>不能这样判断。健康线只是传统掌相名称，不能用于诊断或筛查疾病。</p>
@@ -314,5 +326,5 @@ section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:1
 <p><strong>内容边界：</strong>本站为传统手相术语与民俗观点的整理，不构成科学结论、医疗诊断、心理评估、财务建议或人生预测。请勿据此决定治疗、投资、婚恋、就业或其他重大事项。</p>
 <p>掌纹志 · 传统文化学习与趣味阅读</p>
 </footer>
-<script>(()=>{const details={heart:["感情线","小指侧向食指或中指方向延伸的上方横线。传统手相把它作为情感表达、人际相处的象征，不代表感情结果。"],head:["智慧线","横向或斜向穿过掌心。传统上联系思考、学习习惯与决策风格，不能判断智力。"],life:["生命线","从拇指与食指之间附近起，弧绕拇指根部向掌根延伸。线长短、深浅都不能预测寿命或健康。"],fate:["命运线","常从掌根或掌心向中指方向延伸。传统上象征人生方向与责任感，不决定事业成败。"],sun:["太阳线","常见于无名指下方，传统上联系创作、表现与成果认可。"],marriage:["婚姻线","小指根部下方掌缘的短横纹。条数不能代表婚姻次数或关系质量。"]};const panel=document.getElementById("palmInfo");function pick(k){const d=details[k];if(d)panel.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p>';}document.querySelectorAll("[data-line]").forEach(el=>{el.addEventListener("click",()=>pick(el.dataset.line));el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el.dataset.line);}})});const hand=document.getElementById("anatomyHand"),rh=document.getElementById("rightHand"),lh=document.getElementById("leftHand");function setHand(side){hand.classList.toggle("left",side==="left");rh.setAttribute("aria-pressed",String(side==="right"));lh.setAttribute("aria-pressed",String(side==="left"));}rh.addEventListener("click",()=>setHand("right"));lh.addEventListener("click",()=>setHand("left"));document.getElementById("themeToggle").addEventListener("click",()=>document.body.classList.toggle("auto-dark"));document.getElementById("makeReading").addEventListener("click",()=>{const form=document.getElementById("palmCheck"),out=document.getElementById("readingResult"),groups=[["life","生命线"],["head","智慧线"],["heart","感情线"],["extra","辅助纹"]],chosen=[];for(const [name,title] of groups){const vals=[...form.querySelectorAll('input[name="'+name+'"]:checked')].map(x=>x.value);if(vals.length)chosen.push({title,vals});}const side=form.querySelector('input[name="hand"]:checked')?.value||"未选择";if(!chosen.length){out.classList.add("show");out.innerHTML="<h3>还没有选择纹路</h3><p>先勾选你实际观察到的特征，再生成阅读结果。无需全部填写。</p>";out.scrollIntoView({behavior:"smooth",block:"nearest"});return;}const interpretations={life:"生命线在传统文化中常被用来谈生活节奏与活力象征。线条形态不能推断寿命或身体状况。",head:"智慧线在传统文化中常被用来谈思考习惯与处理问题的风格。它不能测量智力或学习能力。",heart:"感情线在传统文化中常被用来谈情感表达与相处方式。它不能预测恋爱、婚姻或他人的感情。",extra:"辅助纹的名称和解释因流派而异，适合作为民俗图谱观察，不代表财富、职位或未来事件。"};let markup="<h3>你的掌纹观察结果</h3><p><strong>观察手：</strong>"+side+"</p><p>你记录了 "+chosen.length+" 类纹路特征：</p>";for(const item of chosen){markup+="<div><strong>"+item.title+"</strong><p>"+item.vals.join("、")+"</p><p>"+interpretations[item.title==="生命线"?"life":item.title==="智慧线"?"head":item.title==="感情线"?"heart":"extra"]+"</p></div>";}markup+='<p><strong>整体小结：</strong>本次记录显示你观察到了'+chosen.map(x=>x.title).join("、")+'等区域。可以把它作为传统手相术语学习记录，而不是对性格、命运或现实结果的判断。</p><p class="hint">说明：这份结果由你勾选的描述自动整理，不是医学、心理或科学测评，也不会上传你的选择。</p>';out.innerHTML=markup;out.classList.add("show");out.scrollIntoView({behavior:"smooth",block:"nearest"});});document.getElementById("palmCheck").addEventListener("reset",()=>{setTimeout(()=>{const out=document.getElementById("readingResult");out.classList.remove("show");out.innerHTML="";},0);});})();</script></body>
+<script>(()=>{const pageIds=["map","main-lines","minor-lines","patterns","mounts","topics","hand-types","combinations","how-to","faq"];function showPage(id){if(!pageIds.includes(id))id="map";document.querySelectorAll("body>section").forEach(p=>p.classList.toggle("page-active",p.id===id));document.querySelectorAll(".page-nav a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id));if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);window.scrollTo({top:0,behavior:"instant"});}document.querySelectorAll(".page-nav a").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showPage(a.getAttribute("href").slice(1));}));window.addEventListener("hashchange",()=>showPage(location.hash.slice(1)));showPage(location.hash.slice(1)||"map");const details={heart:["感情线","小指侧向食指或中指方向延伸的上方横线。传统手相把它作为情感表达、人际相处的象征，不代表感情结果。"],head:["智慧线","横向或斜向穿过掌心。传统上联系思考、学习习惯与决策风格，不能判断智力。"],life:["生命线","从拇指与食指之间附近起，弧绕拇指根部向掌根延伸。线长短、深浅都不能预测寿命或健康。"],fate:["命运线","常从掌根或掌心向中指方向延伸。传统上象征人生方向与责任感，不决定事业成败。"],sun:["太阳线","常见于无名指下方，传统上联系创作、表现与成果认可。"],marriage:["婚姻线","小指根部下方掌缘的短横纹。条数不能代表婚姻次数或关系质量。"]};const panel=document.getElementById("palmInfo");function pick(k){const d=details[k];if(d)panel.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p>';}document.querySelectorAll("[data-line]").forEach(el=>{el.addEventListener("click",()=>pick(el.dataset.line));el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el.dataset.line);}})});const hand=document.getElementById("anatomyHand"),rh=document.getElementById("rightHand"),lh=document.getElementById("leftHand");function setHand(side){hand.classList.toggle("left",side==="left");rh.setAttribute("aria-pressed",String(side==="right"));lh.setAttribute("aria-pressed",String(side==="left"));}rh.addEventListener("click",()=>setHand("right"));lh.addEventListener("click",()=>setHand("left"));document.getElementById("themeToggle").addEventListener("click",()=>document.body.classList.toggle("auto-dark"));document.getElementById("makeReading").addEventListener("click",()=>{const form=document.getElementById("palmCheck"),out=document.getElementById("readingResult"),groups=[["life","生命线"],["head","智慧线"],["heart","感情线"],["extra","辅助纹"]],chosen=[];for(const [name,title] of groups){const vals=[...form.querySelectorAll('input[name="'+name+'"]:checked')].map(x=>x.value);if(vals.length)chosen.push({title,vals});}const side=form.querySelector('input[name="hand"]:checked')?.value||"未选择";if(!chosen.length){out.classList.add("show");out.innerHTML="<h3>还没有选择纹路</h3><p>先勾选你实际观察到的特征，再生成阅读结果。无需全部填写。</p>";out.scrollIntoView({behavior:"smooth",block:"nearest"});return;}const interpretations={life:"生命线在传统文化中常被用来谈生活节奏与活力象征。线条形态不能推断寿命或身体状况。",head:"智慧线在传统文化中常被用来谈思考习惯与处理问题的风格。它不能测量智力或学习能力。",heart:"感情线在传统文化中常被用来谈情感表达与相处方式。它不能预测恋爱、婚姻或他人的感情。",extra:"辅助纹的名称和解释因流派而异，适合作为民俗图谱观察，不代表财富、职位或未来事件。"};let markup="<h3>你的掌纹观察结果</h3><p><strong>观察手：</strong>"+side+"</p><p>你记录了 "+chosen.length+" 类纹路特征：</p>";for(const item of chosen){markup+="<div><strong>"+item.title+"</strong><p>"+item.vals.join("、")+"</p><p>"+interpretations[item.title==="生命线"?"life":item.title==="智慧线"?"head":item.title==="感情线"?"heart":"extra"]+"</p></div>";}markup+='<p><strong>整体小结：</strong>本次记录显示你观察到了'+chosen.map(x=>x.title).join("、")+'等区域。可以把它作为传统手相术语学习记录，而不是对性格、命运或现实结果的判断。</p><p class="hint">说明：这份结果由你勾选的描述自动整理，不是医学、心理或科学测评，也不会上传你的选择。</p>';out.innerHTML=markup;out.classList.add("show");out.scrollIntoView({behavior:"smooth",block:"nearest"});});document.getElementById("palmCheck").addEventListener("reset",()=>{setTimeout(()=>{const out=document.getElementById("readingResult");out.classList.remove("show");out.innerHTML="";},0);});})();</script></body>
 </html>
