@@ -113,6 +113,24 @@
       "url": "https://medlineplus.gov/genetics/condition/single-palmar-crease/",
       "role": "用于区分掌部解剖褶纹和传统手相线名。",
       "warning": "科普资料不能替代专业医学评估；掌纹外观本身不用于自行诊断。"
+    },
+    {
+      "id": "fortune1800",
+      "title": "New fortune book, or, Conjurer's guide",
+      "author": "匿名编者",
+      "year": "19世纪馆藏版本",
+      "url": "https://en.wikisource.org/wiki/New_fortune_book,_or,_Conjurer%27s_guide",
+      "role": "早期通俗占卜读物，记录当时掌线名称与占卜文化用语。",
+      "warning": "通俗占卜材料，不应当作可靠知识或人生建议。"
+    },
+    {
+      "id": "key1900",
+      "title": "Key To Palmistry",
+      "author": "历史版本作者信息待核",
+      "year": "约1900年代",
+      "url": "https://www.gutenberg.org/files/79203/79203-h/79203-h.htm",
+      "role": "补充早期英语手相书的掌线、手指与掌丘分类，可用于观点比较。",
+      "warning": "部分文本包含对健康、暴力和命运的过时断言；网站只提取术语史，不保留伤害性预言。"
     }
   ],
   "interpretation_policy": [
