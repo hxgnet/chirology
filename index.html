@@ -10,6 +10,13 @@
 .atlas{display:grid;grid-template-columns:minmax(260px,1fr) minmax(230px,.75fr);gap:16px;align-items:center}.hand-stage{background:radial-gradient(ellipse at 50% 44%,#f9e9d9,#efe0d0 70%);border:1px solid #dfc9b4;border-radius:16px;padding:8px}.hand-svg{width:100%;max-height:530px;display:block;transition:transform .25s}.hand-svg.left{transform:scaleX(-1)}.hand-shape{fill:url(#skinGrad);stroke:#a66e4d;stroke-width:2.4;stroke-linejoin:round}.hand-shadow{fill:none;stroke:#c38b69;stroke-width:2;opacity:.5}.crease{fill:none;stroke:#a96f51;stroke-width:2.5;stroke-linecap:round;opacity:.9}.crease.fine{stroke:#bd8766;stroke-width:1.25;opacity:.85}.palm-line{fill:none;stroke:#89533c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;cursor:pointer;transition:stroke-width .15s}.palm-line:hover,.palm-line:focus{stroke:#c04e35;stroke-width:7;outline:none}.palm-line{filter:drop-shadow(0 1px 1px #70452d55)}.crease{pointer-events:none}.crease.fine{stroke-width:1.05;opacity:.72}.hand-stage{box-shadow:inset 0 1px 18px #a77b5420}.palm-card{min-width:0}.diagram-side{display:none}.toolbar{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}.eyebrow{font-size:10px;letter-spacing:.14em;color:var(--accent);font-weight:800}.subnote{font-size:12px;color:var(--muted)}.diagram-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}.diagram-tabs button[aria-pressed=true]{background:var(--accent);color:white}.hand-actions{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:8px}.hand-actions button[aria-pressed=true]{background:var(--accent);color:#fff}.hint{font-size:12px;color:var(--muted)}.readout{border:1px solid var(--line);background:#faf5ee;border-radius:14px;padding:15px;min-height:130px}.readout h3{margin:0 0 6px;color:var(--accent)}.line-list{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.line-list button{border-radius:10px;text-align:left;font-size:12px;background:#fffaf4}.result{display:none;margin-top:14px;border:1px solid #d9c6b1;border-radius:14px;background:#faf5ee;padding:15px}.result.show{display:block}.result h3{margin:0 0 7px}.result ul{margin:7px 0;padding-left:20px}.result .tag{display:inline-block;border-radius:99px;padding:3px 8px;margin:3px;background:#efe2d4;font-size:12px}
 @media(max-width:720px){header{padding:22px 14px 16px}.atlas{grid-template-columns:1fr}.hand-svg{max-height:440px}section,.fold{margin:10px 8px;padding:16px 12px}.fold{padding:0}.fold summary{padding:13px}.fold .fold-body{padding:0 12px 14px}.line-list{grid-template-columns:1fr 1fr}table{display:block;overflow-x:auto}th,td{min-width:112px}}
 body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:#494036;--soft:#342b23;--accent:#d4a17c;color-scheme:dark}body.auto-dark header{background:#29221c}body.auto-dark .hand-stage{background:radial-gradient(ellipse,#49382c,#28211c)}body.auto-dark .hand-shape{fill:#b9825e;stroke:#dfae8b}body.auto-dark .readout,body.auto-dark .result{background:#2b241e}body.auto-dark .line-list button{background:#2b241e;color:var(--ink)}
+
+/* compact unified interface */
+header{padding-top:18px;padding-bottom:12px}header h1{font-size:clamp(23px,3vw,32px)}header>p:nth-of-type(2){font-size:11px;padding:6px 9px}nav{gap:5px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}nav a{white-space:nowrap;font-size:11px;padding:3px 9px}
+section,.fold{max-width:920px;margin:10px auto;padding:15px 18px;border-radius:13px;box-shadow:none}h2{font-size:18px;margin-bottom:9px}.fold summary{padding:11px 15px;font-size:14px}.fold .fold-body{padding:0 15px 14px}
+.atlas{grid-template-columns:minmax(250px,1.05fr) minmax(260px,.95fr);gap:12px;align-items:start}.hand-stage{border-radius:12px;padding:5px}.hand-svg{max-height:470px}.readout{min-height:88px;padding:11px;border-radius:11px}.readout h3{font-size:14px}.readout p{font-size:12px}.line-list{gap:5px;margin-top:7px}.line-list button{padding:6px 9px;border-radius:8px;font-size:11px}.hand-actions{gap:5px;margin-bottom:6px}.hand-actions button,.diagram-tabs button{padding:6px 10px;font-size:12px}.hint{font-size:11px}
+.combined-check{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.check-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}.check-head span{font-size:10px;color:var(--muted)}.combined-check>p{margin:4px 0 7px}.combined-check fieldset{margin:6px 0;padding:6px 8px;border-radius:9px}.combined-check legend{font-size:11px}.combined-check label{margin:2px 8px 2px 0;font-size:11px;gap:4px}.combined-check input{margin:0}.combined-check .hand-actions{margin:8px 0 0}.combined-check button{font-size:11px;padding:6px 10px}.result{margin-top:8px;padding:10px;border-radius:10px;font-size:12px}.result h3{font-size:14px}.result p{margin:4px 0}
+@media(max-width:720px){header{padding:16px 12px 10px}.atlas{grid-template-columns:1fr;gap:9px}.hand-svg{max-height:370px}section,.fold{margin:8px 7px;padding:12px 11px}.fold{padding:0}.fold summary{padding:11px}.fold .fold-body{padding:0 11px 12px}.combined-check{margin-top:10px}.line-list{grid-template-columns:repeat(3,minmax(0,1fr))}.line-list button{text-align:center}.readout{min-height:0}}
 </style></head>
 <body>
 <header>
@@ -29,8 +36,8 @@ body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:
 <hr>
 
 <section id="map">
-<h2>一、手掌位置总览</h2>
-<div class="toolbar"><span class="eyebrow">INTERACTIVE PALM ATLAS</span><span class="subnote">点击掌心编号查看掌纹介绍</span></div>
+<h2>掌纹观察台</h2>
+<div class="toolbar"><span class="eyebrow">PALM ATLAS</span><span class="subnote">点击掌心编号查看掌纹介绍</span></div>
 <div class="diagram-tabs"><button type="button" id="linesTab" aria-pressed="true">主要掌纹</button><button type="button" id="mountsTab" aria-pressed="false">九大掌丘</button></div>
 <div class="hero-grid"><div class="palm-card">
 <div class="hand-actions"><button type="button" id="rightHand" aria-pressed="true">右手预览</button><button type="button" id="leftHand" aria-pressed="false">左手预览</button><button type="button" id="themeToggle">明暗切换</button></div>
@@ -81,7 +88,7 @@ body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:
 <div><div class="readout" id="palmInfo" aria-live="polite"><h3>掌纹图解</h3><p>点击手掌上的深色主线，查看位置与传统名称。切换左右手可预览镜像方向。</p></div>
 <div class="line-list"><button data-line="heart">感情线</button><button data-line="head">智慧线</button><button data-line="life">生命线</button><button data-line="fate">命运线</button><button data-line="sun">太阳线</button><button data-line="marriage">婚姻线</button></div><p class="hint">这是细节化的矢量教学插图，仍是示意图，不是你的真实手纹照片。传统掌纹说法仅供文化阅读。</p></div></div></div>
 </div>
-<p>这是便于理解位置的文字示意图，不是标准测量图。掌纹形态因人而异，光线、角度、皮肤干湿和观察方式都会影响辨认。</p>
+
 </section>
 
 <details class="fold" id="main-lines"><summary>二、主要掌纹图解</summary><div class="fold-body">
@@ -246,19 +253,7 @@ body.auto-dark{--bg:#171513;--card:#211e1a;--ink:#eee5da;--muted:#b4a797;--line:
 <p>以上都是民俗象征，实际表现仍要看学习、练习、沟通和真实环境。</p>
 </div></details>
 
-<section id="selector">
-<h2>七、掌纹自查与相似纹路选择</h2>
-<p>可勾选与你观察到的形态相似的项目。此表是记录工具，不会据此计算命运，也不收集或上传任何信息。</p>
-<form id="palmCheck">
-<fieldset><legend>观察哪只手</legend><label><input type="radio" name="hand" value="左手">左手</label><label><input type="radio" name="hand" value="右手" checked>右手</label><label><input type="radio" name="hand" value="双手对照">双手对照</label></fieldset>
-<fieldset><legend>生命线</legend><label><input type="checkbox" name="life" value="深长连续">深长连续</label><label><input type="checkbox" name="life" value="浅淡">浅淡</label><label><input type="checkbox" name="life" value="弧度明显">弧度明显</label><label><input type="checkbox" name="life" value="有分支">有分支</label><label><input type="checkbox" name="life" value="有断续">有断续</label><label><input type="checkbox" name="life" value="有平行辅助线">有平行辅助线</label></fieldset>
-<fieldset><legend>智慧线</legend><label><input type="checkbox" name="head" value="偏直">偏直</label><label><input type="checkbox" name="head" value="向下弯">向下弯</label><label><input type="checkbox" name="head" value="较长">较长</label><label><input type="checkbox" name="head" value="较短">较短</label><label><input type="checkbox" name="head" value="末端分叉">末端分叉</label><label><input type="checkbox" name="head" value="有岛纹或链状纹">有岛纹或链状纹</label></fieldset>
-<fieldset><legend>感情线</legend><label><input type="checkbox" name="heart" value="偏直">偏直</label><label><input type="checkbox" name="heart" value="弧度明显">弧度明显</label><label><input type="checkbox" name="heart" value="末端分叉">末端分叉</label><label><input type="checkbox" name="heart" value="链状">链状</label><label><input type="checkbox" name="heart" value="有细支线">有细支线</label><label><input type="checkbox" name="heart" value="有断续">有断续</label></fieldset>
-<fieldset><legend>辅助线与特殊纹</legend><label><input type="checkbox" name="extra" value="命运线明显">命运线明显</label><label><input type="checkbox" name="extra" value="命运线断续或浅淡">命运线断续或浅淡</label><label><input type="checkbox" name="extra" value="太阳线明显">太阳线明显</label><label><input type="checkbox" name="extra" value="婚姻线明显">婚姻线明显</label><label><input type="checkbox" name="extra" value="金星带">金星带</label><label><input type="checkbox" name="extra" value="旅行线">旅行线</label><label><input type="checkbox" name="extra" value="十字纹">十字纹</label><label><input type="checkbox" name="extra" value="星纹或三角纹">星纹或三角纹</label><label><input type="checkbox" name="extra" value="网格纹">网格纹</label><label><input type="checkbox" name="extra" value="通贯掌纹">通贯掌纹</label></fieldset>
-<div class="hand-actions"><button class="primary" type="button" id="makeReading">生成我的掌纹阅读</button><button type="reset">清空重选</button></div>
-<div class="result" id="readingResult" aria-live="polite"></div></form>
-<p><strong>记录建议：</strong>先确认纹路所在位置，再判断是连续、断续、分叉、链状还是交叉。不要仅凭一个小纹路下结论。</p>
-</section>
+
 
 <section>
 <h2>八、手型与手指的传统分类</h2>
